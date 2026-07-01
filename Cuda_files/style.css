@@ -1,0 +1,509 @@
+/* for body*/
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* for purple div*/
+.purple{
+    background-color: rgb(128, 7, 128);
+    height: 300px;
+}
+.logo{
+     margin-left: 2%;
+    margin-top: 1.5%;
+}
+.purple-ul{
+    list-style-type: none;
+    margin-left: 72%;
+    margin-top: -2px;
+}
+.purple-ul li a{
+    color: white;
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight:600;
+    text-transform: uppercase;
+}
+.purple-ul li{
+    display: inline;
+    padding: 5px;
+}
+h5{
+   text-align: center; 
+   font-size: 1.2rem;
+   font-weight: 500px;
+   margin-top: 3%;
+   color: white;
+}
+.purple button{
+    display: block;
+    background-color: chocolate;
+    padding: 15px 40px;
+    margin-top: 40px;
+    margin-left: 660px;
+    margin-bottom:0;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+}
+
+/* for blue div*/
+.blue{
+    background-color: darkcyan;
+    height: 400px;
+
+}
+.branding{
+    display: inline-block;
+    width: 20%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.pencil{
+    display: inline-block;
+    width: 20%;
+    border: none;
+    margin: auto;
+}
+.development{
+    display: inline-block;
+    width: 20%;
+    border: none;
+    margin: auto;
+}
+.rocket{
+    display: inline-block;
+    width: 20%;
+    border: none;
+    margin: auto;
+}
+.flag_img{
+    margin-left: 25%;
+}
+.pencil_img{
+    margin-left: 48%;
+}
+.setting_img{
+    margin-left: 25%;
+}
+.rock_img{
+    margin-left: 40%;
+}
+.branding_heading{
+    text-align: center;
+}
+.branding_para{
+    text-align: center;
+    color: antiquewhite;
+    margin-top: 4px;
+}
+.pencil_para{
+    text-align: center;
+    color: antiquewhite;
+    margin-top: 4px;
+}
+.develop_para{
+    text-align: center;
+    color: antiquewhite;
+    margin-top: 4px;
+}
+.rocket_para{
+    text-align: center;
+    color: aliceblue;
+    margin-top: 4px;
+}
+.pencil_heading{
+    text-align: center;
+}
+.development_heading{
+    text-align: center;
+}
+.rocket_heading{
+    text-align: center;
+}
+.blue_heading{
+    text-align: center;
+    color: antiquewhite;
+    font-weight: 600;
+    padding-top: 30px;
+    margin-top:-1;
+}
+.blue_para{
+    text-align: center;
+    color: antiquewhite;
+}
+.black_line{
+    text-align: center;
+    color: black;
+    font-weight: 600;
+}
+
+/* for grey div*/
+.grey{
+    background-color: grey;
+    height: 500px;
+}
+.grey_heading{
+    text-align: center;
+    color: rgb(13, 13, 12);
+    font-weight: 600;
+    padding-top: 30px;
+    margin-top:-1;
+}
+.black_line{
+    text-align: center;
+    color: black;
+    font-weight: 600;
+}
+.grey_para{
+    text-align: center;
+    color: rgb(10, 10, 10);
+}
+.anne_hathway{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.kate_upton{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.olivia_wilde{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.ashlet_greene{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.anne_img{
+    border-radius: 100%;
+    height: 100%;
+    width: 100%;
+}
+.kate_img{
+    border-radius: 100%;
+    height: 100%;
+    width: 100%;
+}
+.olivia_img{
+    border-radius: 100%;
+    height: 100%;
+    width: 100%;
+}
+.ashlet_img{
+    border-radius: 100%;
+    height: 100%;
+    width: 100%;
+}
+.designation{
+    color: blue;
+    text-align: center;
+}
+.description{
+    text-align: center;
+}
+.anne{
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+.ashlet{
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+.kate{
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+.olivia{
+    text-align: center;
+    padding-top: 5px;
+    padding-bottom: 10px;
+}
+.linkedin{
+    width: 30px;
+    height: 30px;
+    padding-top: 5px;
+    margin-left: 3%;
+}
+.facebook{
+    width: 30px;
+    height: 30px;
+    padding-top: 5px;
+    margin-left: 3%;
+}
+.twitter{
+    width: 30px;
+    height: 30px;
+    padding-top: 5px;
+    margin-left: 3%;
+}
+.gmail{
+    width: 30px;
+    height: 30px;
+    padding-top: 5px;
+    margin-left: 3%;
+}
+/* grey div ends here*/
+
+/* white div starts here*/
+.white{
+    background-color: aliceblue;
+    height: 400px;
+}
+.white_heading{
+    text-align: center;
+    color: rgb(13, 13, 12);
+    font-weight: 600;
+    padding-top: 30px;
+    margin-top:-1;
+}
+.white_para{
+    text-align: center;
+    color: rgb(10, 10, 10);
+}
+.web_design{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.html_css{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.graphic_design{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.ui_ux{
+    display: inline-block;
+    width: 10%;
+    border: none;
+    margin-left: 13%;
+    margin-top: 3%;
+}
+.web_design_heading{
+    text-align: center;
+    padding-top: 1px;
+}
+.html_css_heading{
+    text-align: center;
+    padding-top: 1px;
+}
+.graphic_design_heading{
+    text-align: center;
+    padding-top: 1px;
+}
+.ui_ux_heading{
+    text-align: center;
+    padding-top: 1px;
+}
+
+/* brown class starts here*/
+.brown{
+    background-color: rgb(242, 140, 68);
+    height: 950px;
+}
+.brown_heading{
+    text-align: center;
+    color: rgb(13, 13, 12);
+    font-weight: 600;
+    padding-top: 30px;
+    margin-top:-1;
+}
+.brown_para{
+    text-align: center;
+    color: rgb(10, 10, 10);
+    padding-bottom: 10px;
+}
+.web_button{
+    background-color: blue;
+    margin-left: 40%;
+    color: aliceblue;
+    width: 50px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+.all_button{
+    background-color: blue;
+    margin-left: 3%;
+    color: aliceblue;
+    width: 50px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+.alts_button{
+    background-color:blue;
+    margin-left: 3%;
+    color: aliceblue;
+    width: 50px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+.icons_button{
+    background-color:blue;
+    margin-left: 3%;
+    color: aliceblue;
+    width: 50px;
+    height: 25px;
+    text-align: center;
+    border-radius: 5px;
+}
+.isometric_timezone{
+    display: inline-block;
+    border: none;
+    margin-left: 10%;
+    padding-top: 10px;
+    width: 500px;
+    height: 300px;
+}
+.timezone_markup{
+    display: inline-block;
+    border: none;
+    margin-left: 10%;
+    padding-top: 10px;
+    width: 500px;
+    height: 300px;
+}
+.viro_media{
+    display: inline-block;
+    border: none;
+    margin-left: 10%;
+    padding-top: 40px;
+    width: 500px;
+    height: 300px;
+}
+.ismetric_timezone_markup{
+    display: inline-block;
+    border: none;
+    margin-left: 10%;
+    padding-top: 40px;
+    width: 500px;
+    height: 300px;
+}
+.isometric_heading{
+    text-align: center;
+}
+.timezone_mrk_heading{
+    text-align: center;
+
+}
+.viro_heading{
+    text-align: center;
+}
+.isometric_timezone_markup_heading{
+    text-align: center;
+}
+.load_more{
+    background-color:blue;
+    margin-left: 45%;
+    color: aliceblue;
+    width: 200px;
+    height: 25px;
+    border-radius: 5px;
+    margin-top: 2%;
+}
+/* brown class ends here */
+
+/* violet class starts here */
+.violet{
+    background-color: rgb(29, 7, 58);
+    height: 400px;
+}
+.violet_heading{
+    text-align: center;
+    color: rgb(255, 255, 249);
+    font-weight: 600;
+    padding-top: 30px;
+    margin-top:-1;
+}
+.violet_para{
+    text-align: center;
+    color: rgb(245, 241, 241);
+    padding-bottom: 10px;
+}
+.your_name{
+    background-color: rgb(2, 2, 23);
+    width: 100px;
+    margin-left: 20%;
+    padding-left: 10px;
+}
+.your_email{
+    background-color: rgb(2, 2, 23);
+    width: 100px;
+    margin-right: 20%;
+}
+.your_message{
+    background-color: rgb(2, 2, 23);
+    width: 100px;
+    margin-left: 20%;
+}
+.send_message{
+    background-color: rgb(2,2,23);
+    color:aliceblue;
+    width: 400px;
+    border-radius: 5px;
+    margin-left: 35%;
+}
+/* violet class ends here*/
+
+/* footer */
+.footer{
+    background-color: rgb(2,2,23);
+}
+.FB{
+    color: aliceblue;
+    margin-left: 7%;
+}
+.TWT{
+    color: aliceblue;
+    margin-left: 10%;
+}
+.GG{
+  color: aliceblue;
+    margin-left: 10%;  
+}
+.LI{
+    color: aliceblue;
+    margin-left: 10%;
+}
+.BH{
+    color: aliceblue;
+    margin-left: 10%;
+}
+.DB{
+   color: aliceblue;
+    margin-left: 10%;
+} 
+.GH{
+    color: aliceblue;
+    margin-left: 10%;
+}
